@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英雄联盟城邦人格测验</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>英雄联盟城邦人格测验</h1>
+            <p>通过回答 30 个问题，探索你的灵魂归属于符文之地的哪个城邦！</p>
+        </header>
+
+        <div id="quiz-area">
+            <h2 id="question-number">点击下方按钮开始测试</h2>
+            <p id="question-text"></p>
+            
+            <div id="options-container" class="options">
+                </div>
+            
+            <button id="start-button">开始测试</button>
+        </div>
+
+        <div id="result-area" class="hidden">
+            <h2>你的灵魂归属于...</h2>
+            <h1 id="final-city-name"></h1>
+            <p id="city-description"></p>
+            
+            <h3>你的城邦属性值</h3>
+            <div id="score-details">
+                </div>
+            
+            <button id="restart-button">重新测试</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
